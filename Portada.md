@@ -13,4 +13,3 @@
 ![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
 
-
