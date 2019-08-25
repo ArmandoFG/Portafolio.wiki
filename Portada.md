@@ -10,6 +10,5 @@
 ## **Grupo:**
                  3
 
-![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
-
+![](https://plazareal.co.cr/wp-content/uploads/2015/11/Logo-TEC-Color.png)
 
