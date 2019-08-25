@@ -1,13 +1,13 @@
 ## **Estudiante:**
                  Armando Fallas Garro
 
-**## Curso:**
+## **Curso:**
                  Algoritmos y Estructuras de Datos 1
 
-**## Profesor:**
+## **Profesor:**
                  Antonio Gonzales Torres
 
-**## Grupo:**
+## **Grupo:**
                  2
 
 
